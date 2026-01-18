@@ -33,4 +33,10 @@ The formalization process is picking up some gaps in the Mathlib literature, for
 
 There is some "golfing" going on behind the scenes, such as [reducing the imports needed for some Lean files in the project](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/657) (by Tomodovodoo) or [taking advantage of the latest Mathlib lemmas](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/663) (by Alex Irving).  Such technical improvements are not flashy, but certainly very much appreciated, and likely will be crucial in keeping the project compilation times manageable as it scales up.  There is some hope that AI tools can also help with "autogolfing", but such tools have not yet been widely deployed for this task.
 
+While doing some updates for FKS2, I noted that this paper used a neat pair of inequalities
+
+$$ \psi(x^{1/2}) + \psi(x^{1/3}) + \psi(x^{1/7}) \leq \psi(x) - \vartheta(x) \leq \psi(x^{1/2}) + \psi(x^{1/3}) + \psi(x^{1/5})$$
+
+[due to Costa Pereira](https://www.jstor.org/stable/2007805?origin=crossref&seq=1), so I created a (hopefully) [quick subproject](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/A.20quick.20subproject.3A.20Costa.20Pereira.20inequality) to formalize these.
+
 A small technical note: I discovered that if a Lean file is not imported as a lean module to the blueprint file, then it is not picked up in the blueprint.  I discovered this when the LCM project was reporting a suspicious amount of dark green (indicating provability without prerequisites), when in fact it relies on the aforementioned estimates of Dusart which have not yet been proven.
