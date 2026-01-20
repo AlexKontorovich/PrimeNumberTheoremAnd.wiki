@@ -66,3 +66,7 @@ Over at the Erdos problem web site, [Thomas Bloom has proposed](https://www.erdo
 I finished [inputting the informal proofs](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/710) from the FKS2 paper into the project.  With AI tools this was not too difficult (these tools were particularly helpful for inputting in the lengthy tables in the paper).  These are particularly computationally intensive proofs, and it will be a challenge to convert them into formal proofs, but we will cross that bridge when we come to it.
 
 The LCM project is essentially done, with the final PR [coming in this evening](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/708).  This concludes the proof of the least common multiple result assuming a prime number theorem of Dusart.  The students that I am supervising now plan to refactor this proof to make a much more explicit pipeline between the input estimate and the output estimate, so that other prime number theorems than Dusart's can be entered in.  A reasonable first goal here is to input other prime number theorems in short intervals (such as the ones listed [here](https://tme-emt-wiki-gitlab-io-9d3436.gitlab.io/Art09.html)) and see what one gets out of that. (With the aid of Github Copilot, it was an easy matter to [transcribe the results from that wiki into the project](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/724).)
+
+# Day 6 (Jan 20, 2026)
+
+Project leaderboard: Unclaimed 39, Claimed 10, In progress 2, In review 7, Completed 53.
