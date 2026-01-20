@@ -70,3 +70,7 @@ The LCM project is essentially done, with the final PR [coming in this evening](
 # Day 6 (Jan 20, 2026)
 
 Project leaderboard: Unclaimed 39, Claimed 10, In progress 2, In review 7, Completed 53.
+
+The LCM project is officially completed, with a completely formalized proof, starting from the prime number theorem of Dusart, that $\mathrm{LCM}(1,\dots,n)$ is not highly abundant for all $n \geq 89683^2$.  My students will now try to refactor this proof to make it easy to explore alternate inputs, for instance what can be said assuming the Riemann hypothesis.
+
+We've [encountered some issues](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/A.20quick.20subproject.3A.20Costa.20Pereira.20inequality/near/569079157) in the Costa Pereira subproject due to some infinite sums being accidentally written to be over the reals instead of the natural numbers, but this is in the [process of being sorted out](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/730).
