@@ -111,3 +111,5 @@ I think I have a way forward on the BKLNW refactoring.  Much of the problem stem
 # Day 8 (Jan 22, 2026)
 
 Project leaderboard: Unclaimed 37, Claimed 11, In progress 1, In review 0, Completed 68.
+
+[jdominpa](https://github.com/jdominpa) has found a [possible minor error](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/issues/720) in the FKS2 paper, in that a hypothesis $B \geq \max(3/2, 1 + C^2/16R)$ may need to be augmented with an additional constraint $B > C^2/8R$.  In applications where the constants do not need to be explicit, this type of issue is negligible, but unfortunately for this project it is important to get all the constants exactly right, so I have contacted the authors about this issue.
