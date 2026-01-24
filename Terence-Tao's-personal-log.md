@@ -122,3 +122,4 @@ I've figured out a way to formalize the estimation of the logarithmic integral t
 
 Project leaderboard: Unclaimed 43, Claimed 9, In progress 1, In review 2, Completed 69.
 
+I wrote a [brief post on the Zulip](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Personal.20log/near/569879160) to summarize the progress so far.
