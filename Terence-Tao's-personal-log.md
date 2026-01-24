@@ -117,3 +117,8 @@ Project leaderboard: Unclaimed 37, Claimed 11, In progress 1, In review 0, Compl
 CoolRmal has [finished off] the proof of Mertens' second theorem $\sum_{p \leq x} 1/p = \log\log x + B + o(1)$!  This will hopefully be useful for some non-explicit analytic number theory applications.  Mertens' first theorem should soon fall as well.
 
 I've figured out a way to formalize the estimation of the logarithmic integral that will make for a [small mini-project](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Miniproject.3A.20prove.20that.20li.28x.29.3DLi.28x.29.2Bli.282.29.20and.20li.282.29~.201.2E0451). Kevin Buzzard points out that one could circumvent this whole issue by artificially redefining the log integral $\mathrm{li}(x)$ as $\mathrm{Li}(x) + 1.0451$, which would technically work but feels wrong somehow (especially since this version of the integral will be inaccurate by a small roundoff error).  On the other hand, in the Mertens' project above, CoolRmal made a redefinition of the Meissel-Mertens constant that deviated significantly in appearance from the textbook definition, but was a more practical starting point (and was proven equal to the textbook definition after a few lemmas).  So there is a case for using non-traditional definitions of terms, but perhaps only when they provably coincide exactly with the standard definition.
+
+# Day 9 (Jan 22, 2026)
+
+Project leaderboard: Unclaimed 43, Claimed 9, In progress 1, In review 2, Completed 69.
+
