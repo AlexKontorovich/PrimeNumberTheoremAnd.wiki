@@ -125,3 +125,5 @@ Project leaderboard: Unclaimed 43, Claimed 9, In progress 1, In review 2, Comple
 I wrote a [brief post on the Zulip](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Personal.20log/near/569879160) to summarize the progress so far.
 
 Another very minor typo in FKS2 [picked up by jdominpa](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/issues/741); the condition $x_0 \geq 2$ is needed to prove (30), and hence also Theorem 3, although in practice this condition is always going to be satisfied, so this is unlikely to cause major issues.  The Lean formalization exercise forces this sort of excessive pedantry, but this is the price one pays for getting an absolute guarantee of correctness.
+
+[Performed a refactoring of the FKS2 blueprint](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Starting.20on.20FKS2/near/569902688.2E01) to organize the results in a more logical order; will do the same for BKLNW next.  There are a few people who had claimed some tasks relating to the refactored files, but I am hoping that the disruption will be manageable.
