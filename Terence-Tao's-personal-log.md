@@ -108,7 +108,7 @@ Some further errors, this time my fault, have been discovered by the same proces
 
 I think I have a way forward on the BKLNW refactoring.  Much of the problem stems from the appendix to that paper, whose main purpose is to generate a key estimate $|\psi(x) - x| \leq \varepsilon(b) x$ for $x \geq e^b$ that is used as input for the main body of the paper, but which itself requires many inputs from other papers.  Because I was using a single `Inputs` structure to hold the inputs for both the main body and for the appendix, this led to the illogical situation in which the appendix results were using one component of `Inputs` to generate another, which made the entire design choice to route everything through a single `Inputs` structure pointless and confusing.  My solution is to create a new Lean file just for the appendix, with its own namespace and own `Inputs` structure.  There are still some other issues in the main BKLNW paper that will require a bit of refactoring, but I have [formalized the appendix first](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Appendix.20A.20of.20BKLNW/with/569637294), while the existing BKLNW tasks are resolving.
 
-# Day 8 (Jan 22, 2026)
+# Day 9 (Jan 23, 2026)
 
 Project leaderboard: Unclaimed 37, Claimed 11, In progress 1, In review 0, Completed 68.
 
@@ -118,7 +118,7 @@ CoolRmal has [finished off] the proof of Mertens' second theorem $\sum_{p \leq x
 
 I've figured out a way to formalize the estimation of the logarithmic integral that will make for a [small mini-project](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Miniproject.3A.20prove.20that.20li.28x.29.3DLi.28x.29.2Bli.282.29.20and.20li.282.29~.201.2E0451). Kevin Buzzard points out that one could circumvent this whole issue by artificially redefining the log integral $\mathrm{li}(x)$ as $\mathrm{Li}(x) + 1.0451$, which would technically work but feels wrong somehow (especially since this version of the integral will be inaccurate by a small roundoff error).  On the other hand, in the Mertens' project above, CoolRmal made a redefinition of the Meissel-Mertens constant that deviated significantly in appearance from the textbook definition, but was a more practical starting point (and was proven equal to the textbook definition after a few lemmas).  So there is a case for using non-traditional definitions of terms, but perhaps only when they provably coincide exactly with the standard definition.
 
-# Day 9 (Jan 22, 2026)
+# Day 10 (Jan 24, 2026)
 
 Project leaderboard: Unclaimed 43, Claimed 9, In progress 1, In review 2, Completed 69.
 
