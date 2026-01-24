@@ -123,3 +123,5 @@ I've figured out a way to formalize the estimation of the logarithmic integral t
 Project leaderboard: Unclaimed 43, Claimed 9, In progress 1, In review 2, Completed 69.
 
 I wrote a [brief post on the Zulip](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Personal.20log/near/569879160) to summarize the progress so far.
+
+Another very minor typo in FKS2 [picked up by jdominpa](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/issues/741); the condition $x_0 \geq 2$ is needed to prove (30), and hence also Theorem 3, although in practice this condition is always going to be satisfied, so this is unlikely to cause major issues.  The Lean formalization forces this sort of excessive pedantry, but this is the price one pays for getting an absolute guarantee of correctness.
