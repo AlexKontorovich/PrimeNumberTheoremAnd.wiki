@@ -129,3 +129,10 @@ Another very minor typo in FKS2 [picked up by jdominpa](https://github.com/AlexK
 [Performed a refactoring of the FKS2 blueprint](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Starting.20on.20FKS2/near/569902688.2E01) to organize the results in a more logical order; will do the same for BKLNW next.  There are a few people who had claimed some tasks relating to the refactored files, but I am hoping that the disruption will be manageable.
 
 [Yongxi Lin has now also formalized](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/777) Mertens' first theorem, as well as a related integral identity that will be useful later when improving the error term in these inequalities.
+
+# Day 11 (Jan 25, 2026)
+
+Project leaderboard: Unclaimed 36, Claimed 10, In progress 0, In review 5, Completed 74.
+
+Alejandro Radisic has used the recent Lean package [LeanCert](https://github.com/alerad/leancert) [to establish](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/774) some rigorous upper and lower bounds on $\mathrm{li}(2)$, namely $1.039 \leq \mathrm{li}(2) \leq 1.06$ (the true value is $\approx 1.0451$.  But this will be the first time we are using an external import for this project, and so we are [starting a discussion](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Miniproject.3A.20prove.20that.20li.28x.29.3DLi.28x.29.2Bli.282.29.20and.20li.282.29~.201.2E0451/near/569934856) to see if there will be any technical issues in adopting this.
+
