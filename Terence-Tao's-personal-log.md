@@ -143,3 +143,5 @@ One technical speedbump I encountered was that the CI check was reporting bluepr
 # Day 11 (Jan 25, 2026)
 
 Project leaderboard: Unclaimed 34, Claimed 10, In progress 1, In review 4, Completed 81.
+
+We are now entering the more computational side of the FKS2/BKLNW papers for the first time, in particular [trying to formalize the fact](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/804) that a certain estimate holds for all parameter choices in a table with about 25 rows in it.  We have formalized the numerical property that these rows need to satisfy, and a proof that the first row obeys these properties, but doing the latter verification 24 more times would be tedious (though hopefully straightforward for modern AI tools).  Recompiling these 25 proofs every time the files are updated could be noticeably problematic, so I plan to refactor all the computational component of the table to a separate standalone Lean file that only needs to be compiled once (at least until Mathlib updates).  This will hopefully serve as a template for how to handle the many other tables in these papers.
