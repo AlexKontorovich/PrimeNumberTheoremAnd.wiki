@@ -140,3 +140,6 @@ Alejandro Radisic has used the recent Lean package [LeanCert](https://github.com
 
 One technical speedbump I encountered was that the CI check was reporting blueprint latex errors.  Sometimes the error message lets one clearly locate what the error is and where it is located, allowing for easy fixes, but there was one mysterious error about "[missing $ inserted](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/actions/runs/21336729329/job/61409753972)" that stumped me for a while.  Eventually, I had to build the blueprint locally (using `lake build :blueprint`) and compile the resulting blueprint (in `.lake/build/blueprint`, using `xelatex` since `pdflatex` for some reason doesn't like some of the blueprint LaTeX features) to find the error; even with this I had to start commenting out some code until I finally localized the issue to having LaTeX in section headers.  I'm recording this issue here in case I (or anyone else) encounters something similar in the future.
 
+# Day 11 (Jan 25, 2026)
+
+Project leaderboard: Unclaimed 34, Claimed 10, In progress 1, In review 4, Completed 81.
