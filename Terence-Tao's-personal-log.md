@@ -140,8 +140,12 @@ Alejandro Radisic has used the recent Lean package [LeanCert](https://github.com
 
 One technical speedbump I encountered was that the CI check was reporting blueprint latex errors.  Sometimes the error message lets one clearly locate what the error is and where it is located, allowing for easy fixes, but there was one mysterious error about "[missing $ inserted](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/actions/runs/21336729329/job/61409753972)" that stumped me for a while.  Eventually, I had to build the blueprint locally (using `lake build :blueprint`) and compile the resulting blueprint (in `.lake/build/blueprint`, using `xelatex` since `pdflatex` for some reason doesn't like some of the blueprint LaTeX features) to find the error; even with this I had to start commenting out some code until I finally localized the issue to having LaTeX in section headers.  I'm recording this issue here in case I (or anyone else) encounters something similar in the future.
 
-# Day 11 (Jan 25, 2026)
+# Day 12 (Jan 26, 2026)
 
 Project leaderboard: Unclaimed 34, Claimed 10, In progress 1, In review 4, Completed 81.
 
 We are now entering the more computational side of the FKS2/BKLNW papers for the first time, in particular [trying to formalize the fact](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/804) that a certain estimate holds for all parameter choices in a table with about 25 rows in it.  We have formalized the numerical property that these rows need to satisfy, and a proof that the first row obeys these properties, but doing the latter verification 24 more times would be tedious (though hopefully straightforward for modern AI tools).  Recompiling these 25 proofs every time the files are updated could be noticeably problematic, so I plan to refactor all the computational component of the table to a separate standalone Lean file that only needs to be compiled once (at least until Mathlib updates).  This will hopefully serve as a template for how to handle the many other tables in these papers.
+
+# Day 13 (Jan 27, 2026)
+
+Project leaderboard: Unclaimed 34, Claimed 9, In progress 0, In review 1, Completed 89.
