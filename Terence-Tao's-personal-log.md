@@ -149,3 +149,7 @@ We are now entering the more computational side of the FKS2/BKLNW papers for the
 # Day 13 (Jan 27, 2026)
 
 Project leaderboard: Unclaimed 34, Claimed 9, In progress 0, In review 1, Completed 89.
+
+[Getting close](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Miniproject.3A.20prove.20that.20li.28x.29.3DLi.28x.29.2Bli.282.29.20and.20li.282.29~.201.2E0451/with/570266398) to being able to adopt LeanCert to solve numerical verifications (starting with the numerical estimation of li(2)).  The plan is to keep all the theoretical components of the verification within the main blueprint system, and have a dedicated file to do the purely numerical component using LeanCert as an import.  However, we are double checking that importing LeanCert will not impact the mathlib caching system, which is essential to keep mathlib updates possible within a reasonable time.
+
+The tables are refactored in a similar way.  One speedbump is that a key table (Table 8) in BKLNW turned out to have two versions: a short version appearing in the published paper, and an extended paper with many more rows.  It is the extended table which is needed to verify other calculations.  So the BKLNW table file now has both tables, and an [outstanding task](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/issues/807) to verify that the short version is weaker than the longer one.
