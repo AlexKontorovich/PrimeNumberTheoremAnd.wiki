@@ -163,3 +163,5 @@ I have been adopting a "top down" approach to formalization in which I started w
 # Day 14 (Jan 28, 2026)
 
 Project leaderboard: Unclaimed 31, Claimed 13, In progress 1, In review 1, Completed 89.
+
+A test [project by Harald Helfgott](https://alexkontorovich.github.io/PrimeNumberTheoremAnd/blueprint/primary-chapter.html#a0000000032) to formalize an identity involving the error term in the Mobius prime number theorem has now been completed thanks to the work of many contributors, with the final step finished off [by Steven Rossi](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/814).
