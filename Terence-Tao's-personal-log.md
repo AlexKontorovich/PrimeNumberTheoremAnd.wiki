@@ -169,3 +169,7 @@ A test [project by Harald Helfgott](https://alexkontorovich.github.io/PrimeNumbe
 To deal with the rounding issues it looks like the simplest fix is to pad all numerical constants in various paper with safety margins, e.g., multiplying them by 1.01 or 1.001, with the multiplier increasing as one goes up the dependency chain of constants.  So the final results may now be weaker by a percentage point or so from what is in print, especially if there is a long chain of dependencies, but hopefully once we have an integrated network in place these safety margins can be optimized away.
 
 Separately in the PNT+ project (largely outside of the IEANTN, but sharing the same infrastructure), Alex Kontorovich and his team at Rutgers are [launching a project](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/IwaniecKowalski) to begin formalizing the well-known text of Iwaniec and Kowalski.  Getting the whole text formalized sounds ambitious, but perhaps some significant portion is within reach now.  Separately, the last remaining part of the Strong PNT project is in the process of [getting properly blueprinted](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/819).   (A full proof of the final theorem was achieved separately by Morph Inc., but it did not quite follow the blueprint we had, and it is non-trivial to integrate that proof into our repository.)  
+
+# Day 15 (Jan 29, 2026)
+
+Project leaderboard: Unclaimed 30, Claimed 14, In progress 0, In review 1, Completed 92.
