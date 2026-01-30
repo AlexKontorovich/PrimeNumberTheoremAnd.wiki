@@ -173,3 +173,10 @@ Separately in the PNT+ project (largely outside of the IEANTN, but sharing the s
 # Day 15 (Jan 29, 2026)
 
 Project leaderboard: Unclaimed 30, Claimed 14, In progress 0, In review 1, Completed 92.
+
+Build times for the LeanCert li(2) verification exceed an hour on slow machines, so we are converging on a compromise: the lengthy numerical verification will be formalized in a Lean file, but this Lean file will be disconnected from the main project and so will not be forced to be built by default.
+
+
+# Day 16 (Jan 30, 2026)
+
+Project leaderboard: Unclaimed 30, Claimed 14, In progress 0, In review 1, Completed 92.
