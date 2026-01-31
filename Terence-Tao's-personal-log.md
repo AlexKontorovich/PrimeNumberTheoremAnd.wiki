@@ -185,3 +185,5 @@ Project leaderboard: Unclaimed 30, Claimed 14, In progress 0, In review 1, Compl
 Project leaderboard: Unclaimed 30, Claimed 14, In progress 0, In review 1, Completed 92.
 
 Progress on my end was held up for a day or so due to some technical mathlib local build issues, but with [help from other project contributors](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/norm_add.E2.82.84_le/with/571221010) I managed to resolve the problem.  I have now been able to [implement the safety margin idea](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/827) mentioned previously; if it works for the test set of tables, then it will hopefully be a model for other numerical components of the project.
+
+LeanCert is [now merged](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/774) into our project; we will see if any significant performance issues arise.
