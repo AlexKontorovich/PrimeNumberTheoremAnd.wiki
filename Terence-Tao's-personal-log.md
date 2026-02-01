@@ -189,3 +189,7 @@ Progress on my end was held up for a day or so due to some technical mathlib loc
 LeanCert is [now merged](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/774) into our project; we will see if any significant performance issues arise.
 
 Started a new miniproject to formalize the [classical Chebyshev estimates](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/New.20miniproject.3A.20Chebyshev.20bounds), which could serve as a substitute for a slightly weaker estimate of Rosser and Schoenfeld that is used in the literature.  This is a large number of small tasks which should be suitable for beginners.
+
+# Day 18 (Feb 1, 2026)
+
+Project leaderboard: Unclaimed 37, Claimed 16, In progress 0, In review 3, Completed 95.
