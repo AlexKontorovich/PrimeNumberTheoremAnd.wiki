@@ -193,3 +193,8 @@ Started a new miniproject to formalize the [classical Chebyshev estimates](https
 # Day 18 (Feb 1, 2026)
 
 Project leaderboard: Unclaimed 37, Claimed 16, In progress 0, In review 3, Completed 95.
+
+I am realizing that the Chebyshev project will require a numerical verification of $\psi(x) \leq 1.11 x$ for all small $x$; with some AI assistance I realized that the original bounds would require verification up to around $x \leq 10^6$, but with some ad hoc optimizations I could get it down to more like $x \leq 10^5$.  Still, this might be a little tricky to do natively in Lean.  It will be interesting to see how that develops.
+
+Formalizing that the tables in BKLNW are compatible with each other has proven to be surprisingly slow, even with safety margins implemented, due to various typos entered in when transcribing the tables using a mix of manual and AI autocompleted text.  It appears that spot checks of AI-autocompleted tables is not fully reliable.  Still, the errors are relatively easy to catch, check, and fix, so this should only be a short-term problem.
+
