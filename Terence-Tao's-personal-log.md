@@ -198,3 +198,5 @@ I am realizing that the Chebyshev project will require a numerical verification 
 
 Formalizing that the tables in BKLNW are compatible with each other has proven to be surprisingly slow, even with safety margins implemented, due to various typos entered in when transcribing the tables using a mix of manual and AI autocompleted text.  It appears that spot checks of AI-autocompleted tables is not fully reliable.  Still, the errors are relatively easy to catch, check, and fix, so this should only be a short-term problem.
 
+Pietro Monticone is doing automated runs of Aristotle on the project which is picking up any number of misformalizations, for instance [here](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Starting.20on.20BKLNW/near/571319506) a typo in a definition of a quantity $a_2$ was picked up because a numerical table of values for $a_2$ was incorrect.  
+
