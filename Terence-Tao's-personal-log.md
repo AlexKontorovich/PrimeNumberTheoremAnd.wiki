@@ -200,4 +200,10 @@ Formalizing that the tables in BKLNW are compatible with each other has proven t
 
 Pietro Monticone is doing automated runs of Aristotle on the project which is picking up any number of misformalizations, for instance [here](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Starting.20on.20BKLNW/near/571319506) a typo in a definition of a quantity $a_2$ was picked up because a numerical table of values for $a_2$ was incorrect.  
 
+# Day 19 (Feb 2, 2026)
+
+Project leaderboard: Unclaimed 34, Claimed 13, In progress 0, In review 1, Completed 106.
+
 A large fraction of the Chebyshev tasks are in fact already formalized now, thanks to the quick work of Pietro Monticone and Alistair Irving (and also Aristotle, although here many of the proofs are actually manually written).  Some of the lemmas that I had anticipated to be extremely lengthy case checks ended up being quite straightforward after using powerful Lean tactics such as `omega`, which is I guess part of why we have these tactics in the first place.
+
+
