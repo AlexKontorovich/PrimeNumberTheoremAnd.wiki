@@ -206,4 +206,8 @@ Project leaderboard: Unclaimed 34, Claimed 13, In progress 0, In review 1, Compl
 
 A large fraction of the Chebyshev tasks are in fact already formalized now, thanks to the quick work of Pietro Monticone and Alistair Irving (and also Aristotle, although here many of the proofs are actually manually written).  Some of the lemmas that I had anticipated to be extremely lengthy case checks ended up being quite straightforward after using powerful Lean tactics such as `omega`, which is I guess part of why we have these tactics in the first place.
 
+# Day 20 (Feb 3, 2026)
+
+Project leaderboard: Unclaimed 28, Claimed 14, In progress 0, In review 3, Completed 109.
+
 
