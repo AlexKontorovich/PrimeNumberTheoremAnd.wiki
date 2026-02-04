@@ -211,3 +211,8 @@ A large fraction of the Chebyshev tasks are in fact already formalized now, than
 Project leaderboard: Unclaimed 28, Claimed 14, In progress 0, In review 3, Completed 109.
 
 Harald Helfgott has started formalizing several key theorems from Wheeden-Zygmund and Montgomery-Vaughan in Lean, such as integration by parts for the Riemann-Stieltjes integral.  [He and I had some discussion](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Formalizing.20Riemann-Stieltjes.20theory/near/571807586.2E01) on how best to document these formalizations and integrate them with the rest of the project.
+
+# Day 20 (Feb 3, 2026)
+
+Project leaderboard: Unclaimed 28, Claimed 14, In progress 0, In review 1, Completed 111.
+
