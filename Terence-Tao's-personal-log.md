@@ -216,3 +216,4 @@ Harald Helfgott has started formalizing several key theorems from Wheeden-Zygmun
 
 Project leaderboard: Unclaimed 28, Claimed 14, In progress 0, In review 1, Completed 111.
 
+A technical issue with the Mathlib docgen CI has prevented us from building the blueprint (or anything else in the repository) for a few days, but [Aayush Rajasekaran has implemented a workaround](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/CI.20issues/near/572001765) (basically by downgrading docgen-action).
