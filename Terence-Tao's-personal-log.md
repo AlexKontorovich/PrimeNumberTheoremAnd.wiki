@@ -212,10 +212,14 @@ Project leaderboard: Unclaimed 28, Claimed 14, In progress 0, In review 3, Compl
 
 Harald Helfgott has started formalizing several key theorems from Wheeden-Zygmund and Montgomery-Vaughan in Lean, such as integration by parts for the Riemann-Stieltjes integral.  [He and I had some discussion](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Formalizing.20Riemann-Stieltjes.20theory/near/571807586.2E01) on how best to document these formalizations and integrate them with the rest of the project.
 
-# Day 20 (Feb 3, 2026)
+# Day 21 (Feb 4, 2026)
 
 Project leaderboard: Unclaimed 28, Claimed 14, In progress 0, In review 1, Completed 111.
 
 A technical issue with the Mathlib docgen CI has prevented us from building the blueprint (or anything else in the repository) for a few days, but [Aayush Rajasekaran has implemented a workaround](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/CI.20issues/near/572001765) (basically by downgrading docgen-action).
 
 I've [started a new subproject](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/New.20subproject.3A.20CH2/near/572043705), to formalize the estimates of Chirre-Helfgott, which can control the Chebyhshev function via Fourier analysis (and numerical verification of the Riemann hypothesis).  This will eventually link up with the existing FKS2/BKLNW formalization, although this may take a while.
+
+# Day 22 (Feb 5, 2026)
+
+Project leaderboard: Unclaimed 30, Claimed 20, In progress 0, In review 1, Completed 111.
