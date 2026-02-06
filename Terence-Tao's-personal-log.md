@@ -228,3 +228,4 @@ Project leaderboard: Unclaimed 30, Claimed 20, In progress 0, In review 1, Compl
 
 Project leaderboard: Unclaimed 28, Claimed 19, In progress 0, In review 3, Completed 112.
 
+The work we have put in on Chebyshev bounds and on the least common multiple of $1,\dots,n$ has had an unexpected payoff: an [unrelated project requires](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Bounds.20on.20LCM.281.2E.2En.29.20in.20Mathlib) an upper bound on $L_n = \mathrm{lcm}(1,\dots,n)$, which we have almost already achieved in the project, except that we are missing a basic identity $\log L_n = \psi(n)$ which I will shortly create tasks to establish.
