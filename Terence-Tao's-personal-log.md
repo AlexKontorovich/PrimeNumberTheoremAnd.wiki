@@ -223,3 +223,8 @@ I've [started a new subproject](https://leanprover.zulipchat.com/#narrow/channel
 # Day 22 (Feb 5, 2026)
 
 Project leaderboard: Unclaimed 30, Claimed 20, In progress 0, In review 1, Completed 111.
+
+# Day 23 (Feb 6, 2026)
+
+Project leaderboard: Unclaimed 28, Claimed 19, In progress 0, In review 3, Completed 112.
+
