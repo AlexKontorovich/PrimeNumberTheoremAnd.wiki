@@ -239,3 +239,5 @@ Project leaderboard: Unclaimed 28, Claimed 18, In progress 0, In review 2, Compl
 Project leaderboard: Unclaimed 28, Claimed 17, In progress 0, In review 3, Completed 114.
 
 I have done some refactoring, moving some common definitions to a single file at the start of the project dependency tree, and also started integrating some numerical results of e Silva, Herzog, and Pardi.  The blueprint docgen is still having issues, but is temporarily fixed, allowing me to create some new issues.
+
+After [some discussions with Alejandro Radisic](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/LeanCert.20for.20numerical.20log.20bounds.20.28re.3A.20PNT.23892.2C.20PNT.23914.29) it looks like we may be reviving the archaic practice of compiling logarithm tables, now as a verified Lean file, that is intended to be built once and then referred to as a stable import.
