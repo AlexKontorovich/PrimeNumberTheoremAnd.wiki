@@ -234,7 +234,7 @@ The work we have put in on Chebyshev bounds and on the least common multiple of 
 
 Project leaderboard: Unclaimed 28, Claimed 18, In progress 0, In review 2, Completed 114.
 
-# Day 24 (Feb 7, 2026)
+# Day 25 (Feb 8, 2026)
 
 Project leaderboard: Unclaimed 28, Claimed 17, In progress 0, In review 3, Completed 114.
 
@@ -242,3 +242,6 @@ I have done some refactoring, moving some common definitions to a single file at
 
 After [some discussions with Alejandro Radisic](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/LeanCert.20for.20numerical.20log.20bounds.20.28re.3A.20PNT.23892.2C.20PNT.23914.29) it looks like we may be reviving the archaic practice of compiling logarithm tables, now as a verified Lean file, that is intended to be built once and then referred to as a stable import. UPDATE: Alejandro [has in fact completed this refactoring already](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/916)!
 
+# Day 26 (Feb 9, 2026)
+
+Project leaderboard: Unclaimed 36, Claimed 21, In progress 0, In review 2, Completed 117.
