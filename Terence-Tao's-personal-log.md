@@ -247,3 +247,7 @@ After [some discussions with Alejandro Radisic](https://leanprover.zulipchat.com
 Project leaderboard: Unclaimed 36, Claimed 21, In progress 0, In review 2, Completed 117.
 
 An [issue came up](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/CI.20issues) with the LeanCert import, in that it was discovered that it introduced several non-standard axioms, at least one of which was actually false.  Alejandro has already addressed these issues, but it spawned a further discussion about the risks of dependency on experimental imports.  For the current use case (to formally verify numerical inequalities, such as those required for building logarithm tables), the downside risk seems acceptable to me, since one always has the option of replacing the imports by `sorry`s instead (assuming the imports are purely of a propositional nature, so one can use propositional extensionality).
+
+# Day 27 (Feb 10, 2026)
+
+Project leaderboard: Unclaimed 31, Claimed 21, In progress 0, In review 3, Completed 121.
