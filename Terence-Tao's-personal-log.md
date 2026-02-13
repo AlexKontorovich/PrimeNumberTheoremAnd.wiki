@@ -263,3 +263,7 @@ Project leaderboard: Unclaimed 30, Claimed 22, In progress 0, In review 3, Compl
 Project leaderboard: Unclaimed 30, Claimed 27, In progress 0, In review 2, Completed 123.
 
 [Alejandro Radisic](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/issues/911) pointed out a subtle issue with the formalization of the prime gap tables of [e Silva, Herzog, and Pardi](https://www.ams.org/journals/mcom/2014-83-288/S0025-5718-2013-02787-1/), which among other things contains a list of record prime gaps amongst the primes up to $4 \times 10^{18}$.  I had formalized the statement that every entry in this table corresponds to a record prime gap, but I neglected to also formalize the converse statement that every record prime gap up to $4 \times 10^{18}$ also appears in this table.  Like Sherlock Holmes' "dog that did not not bark in the night", the absences in the table are at least as informative as the entries, and in fact for a later application it was the absence of unusually large gaps which was important.  I am now adding in these converse claims, and also adding some consequences of these claims (in particular, an upper bound on the prime gaps up to $4 \times 10^{18}$ as "unit tests".
+
+# Day 30 (Feb 13, 2026)
+
+Project leaderboard: Unclaimed 39, Claimed 25, In progress 0, In review 2, Completed 125.
