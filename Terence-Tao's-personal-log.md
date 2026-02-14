@@ -271,3 +271,5 @@ Project leaderboard: Unclaimed 39, Claimed 25, In progress 0, In review 2, Compl
 # Day 31 (Feb 14, 2026)
 
 Project leaderboard: Unclaimed 32, Claimed 31, In progress 0, In review 2, Completed 126.
+
+Pietro has used Aristotle once again to [point out](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/issues/950) [several misformalizations](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/New.20subproject.3A.20CH2/with/573913277), arising from typos, and confusion between positive integers and natural numbers.  In particular a large table of prime gaps that we were intending to use as an axiom was technically incomplete because (as stated) it did not address gaps of length zero.  This would have been bad for the project as we would be importing a false axiom, which of course can imply anything!  Fortunately we had a unit test in place to test that table up to primes of size 30, and by disproving that version of the claim, the misformalization was discovered.  So the unit test was working exactly as intended.
