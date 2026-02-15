@@ -279,3 +279,5 @@ Launched a few small tertiary subprojects.  One is to [formalize the standard ar
 # Day 32 (Feb 15, 2026)
 
 Project leaderboard: Unclaimed 33, Claimed 27, In progress 1, In review 5, Completed 133.
+
+The Goldbach subproject is rapidly being formalized, with many contributions by Aaron Lin in particular, who [also noted](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/978) a very slight error in the verification of the odd Goldbach conjecture by Ramare and Saouter in 2003: they claimed to verify the conjecture up to $113256 \times 10 ^ 17$, but on formalizing the proof Aaron found out that they actually only verified up to the very slightly smaller $11325599999999886744004$.  This has no actual impact since these results have since been superseded in multiple ways (most obviously by Helfgott's full resolution of the odd Goldbach conjecture), and it is not too difficult to do a bit more computation to extend Ramare and Saouter's work back to the original claim (this was done, with different numerical constants, by Kadiri and Lumley a bit later), but it does show that formalization can pick up these sorts of very minor issues in the literature.
