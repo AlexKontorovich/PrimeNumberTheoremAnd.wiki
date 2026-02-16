@@ -284,6 +284,8 @@ The Goldbach subproject is rapidly being formalized, with many contributions by 
 
 [Alistair Irving](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/LeanCert.20for.20numerical.20log.20bounds.20.28re.3A.20PNT.23892.2C.20PNT.23914.29/near/573956544) pointed out that it is not necessary for some of the key results in PNT+, such as the medium prime number theorem, to be dependent on LeanCert (which in turn depends on `native_decide`), and that reducing the dependencies could be valuable for downstream projects that use various components of the PNT+ in their own formalizations.  I have therefore [reverted the small number of code changes](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/981) in which we were using the log tables to verify various simple numerical inequalities, and instead use more ad hoc appeals to various Mathlib lemmas.
 
+The [Ramanujan project is now live](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/New.20subproject.3A.20Ramanujan's.20inequality), adding a large number of further small tasks to the project.
+
 # Day 33 (Feb 16, 2026)
 
 Project leaderboard: Unclaimed 39, Claimed 36, In progress 0, In review 3, Completed 138.
