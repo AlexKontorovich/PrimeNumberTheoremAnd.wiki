@@ -294,9 +294,10 @@ Project leaderboard: Unclaimed 39, Claimed 36, In progress 0, In review 3, Compl
 
 Project leaderboard: Unclaimed 37, Claimed 36, In progress 0, In review 1, Completed 144.
 
-There is some interesting discussion on the Goldbach thread about how feasible it would be to actually formalize in Lean a computational statement needed in the proof of the odd Goldbach conjecture, namely that $[N, N + 4 \times 10^{18}]$ contains a prime for all $1 \leq N \leq 10^{30}$ (the upper bound for $N$ is somewhat negotiable).  One approach here is to create a "ladder" of about $10^{12}$ primes that touch each of these intervals, but while such a ladder can be precomputed, its size is prohibitive.  But it seems that verified primality testing in Lean is fast enough that such a verified computation might actually be within reach.
+There is some interesting discussion on [the Goldbach thread](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/New.20subproject.3A.20Odd.20goldbach.20for.20small.20n) about how feasible it would be to actually formalize in Lean a computational statement needed in the proof of the odd Goldbach conjecture, namely that $[N, N + 4 \times 10^{18}]$ contains a prime for all $1 \leq N \leq 10^{30}$ (the upper bound for $N$ is somewhat negotiable).  One approach here is to create a "ladder" of about $10^{12}$ primes that touch each of these intervals, but while such a ladder can be precomputed, its size is prohibitive.  But it seems that verified primality testing in Lean is fast enough that such a verified computation might actually be within reach.
 
 # Day 35 (Feb 18, 2026)
 
 Project leaderboard: Unclaimed 36, Claimed 32, In progress 0, In review 2, Completed 146.
 
+Li Xuanji [started a discussion](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Log.20tables) on alternate ways to generate the log tables, leading to some interesting pointers to rapidly convergent series for the log and exponential functions.
