@@ -301,3 +301,7 @@ There is some interesting discussion on [the Goldbach thread](https://leanprover
 Project leaderboard: Unclaimed 36, Claimed 32, In progress 0, In review 2, Completed 146.
 
 Li Xuanji [started a discussion](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Log.20tables) on alternate ways to generate the log tables, leading to some interesting pointers to rapidly convergent series for the log and exponential functions.
+
+# Day 36 (Feb 19, 2026)
+
+Project leaderboard: Unclaimed 34, Claimed 35, In progress 0, In review 4, Completed 146.
