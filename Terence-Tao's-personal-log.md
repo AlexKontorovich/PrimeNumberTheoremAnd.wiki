@@ -318,4 +318,8 @@ Project leaderboard: Unclaimed 31, Claimed 34, In progress 0, In review 6, Compl
 
 Project leaderboard: Unclaimed 29, Claimed 35, In progress 0, In review 5, Completed 151.
 
-Thanks to a [rather heroic effort by Alex Kontorovich](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/784), the formalization of the solution to Erdos 392 is now complete!  Here was a situation where two major AI tools (Claude and Aristotle) both struggled, ultimately due to some misformalizations and typos in the blueprint and Lean file that required expert human intervention.
+Thanks to a [rather heroic effort by Alex Kontorovich](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/784), the formalization of the solution to Erdos 392 is now complete!  Here was a situation where two major AI tools (Claude and Aristotle) both struggled, ultimately due to some misformalizations and typos in the blueprint and Lean file that required expert human intervention. (See also [Alex's social media post](https://x.com/AlexKontorovich/status/2025937813259039213) on his experience.)
+
+# Day 40 (Feb 23, 2026)
+
+Project leaderboard: Unclaimed 29, Claimed 33, In progress 0, In review 5, Completed 153.
