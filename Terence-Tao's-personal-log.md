@@ -332,16 +332,22 @@ Project leaderboard: Unclaimed 24, Claimed 32, In progress 1, In review 7, Compl
 
 Project leaderboard: Unclaimed 24, Claimed 32, In progress 0, In review 5, Completed 159.
 
-# Day 43 (Feb 25, 2026)
+# Day 43 (Feb 26, 2026)
 
 Project leaderboard: Unclaimed 23, Claimed 28, In progress 2, In review 2, Completed 165.
 
-# Day 44 (Feb 26, 2026)
+# Day 44 (Feb 27, 2026)
 
 Project leaderboard: Unclaimed 23, Claimed 27, In progress 2, In review 2, Completed 166.
 
-# Day 45 (Feb 27, 2026)
+# Day 45 (Feb 28, 2026)
 
 Project leaderboard: Unclaimed 21, Claimed 28, In progress 2, In review 2, Completed 167.
 
 The section on <A HREF="https://alexkontorovich.github.io/PrimeNumberTheoremAnd/blueprint/secondary-chapter.html#chebyshev-estimates-sec">Chebyshev's estimates</A> is now fully formalized, thus for instance we have formalized the theorem that $\psi(x) \leq 1.11 x$ for all $x>0$.
+
+# Day 45 (Mar 1, 2026)
+
+Project leaderboard: Unclaimed 18, Claimed 28, In progress 2, In review 1, Completed 171.
+
+Project leaderboard: Unclaimed 21, Claimed 28, In progress 2, In review 2, Completed 167.
