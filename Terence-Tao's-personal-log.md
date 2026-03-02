@@ -350,4 +350,4 @@ The section on <A HREF="https://alexkontorovich.github.io/PrimeNumberTheoremAnd/
 
 Project leaderboard: Unclaimed 18, Claimed 28, In progress 2, In review 1, Completed 171.
 
-Project leaderboard: Unclaimed 21, Claimed 28, In progress 2, In review 2, Completed 167.
+Making a push now to formalize more of the Chirre-Helfgott paper.  Helfgott has supplied an alternate version of the Fourier-analytic considerations in Section 4.1 that is self-contained, and hopefully easier to formalize.
