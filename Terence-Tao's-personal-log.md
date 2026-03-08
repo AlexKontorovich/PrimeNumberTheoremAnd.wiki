@@ -382,3 +382,7 @@ Project leaderboard: Unclaimed 36, Claimed 26, In progress 2, In review 2, Compl
 
 Another, potentially more serious issue found in the Ramanujan project: the arguments implicitly assume that a certain quantity $m_a$ is non-negative, but we need to apply it in a case where it is negative.  This is likely fixable, but with some non-trivial changes to the argument, and I have contacted the authors about this.
 
+# Day 52 (Mar 7, 2026)
+
+Project leaderboard: Unclaimed 35, Claimed 26, In progress 2, In review 1, Completed 178.
+
