@@ -390,10 +390,22 @@ Project leaderboard: Unclaimed 35, Claimed 26, In progress 2, In review 1, Compl
 
 Project leaderboard: Unclaimed 35, Claimed 26, In progress 2, In review 1, Completed 178.
 
-# Day 53 (Mar 9, 2026)
+# Day 54 (Mar 9, 2026)
 
 Project leaderboard: Unclaimed 35, Claimed 25, In progress 2, In review 1, Completed 179.
 
-# Day 54 (Mar 10, 2026)
+# Day 55 (Mar 10, 2026)
 
 Project leaderboard: Unclaimed 35, Claimed 23, In progress 2, In review 3, Completed 179.
+
+# Day 56 (Mar 11, 2026)
+
+Project leaderboard: Unclaimed 35, Claimed 23, In progress 2, In review 3, Completed 179.
+
+# Day 57 (Mar 12, 2026)
+
+Project leaderboard: Unclaimed 35, Claimed 23, In progress 2, In review 1, Completed 181.
+
+Heard back from the authors of the source papers for the Ramanujan paper acknowledging the sign issue, but there should be a repair that does not dramatically alter the structure of the argument.  However, some of the theorems in the current blueprint are already claimed by various contributors, so they will need to be notified if the theorem statements change.
+
+One of the theorems in that project, `pi_bound_2`, had an incorrect reference in the source material (it pointed to one paper by Buthe instead of another), and as such was not previously assigned as a task, but I have now chased down the references and added enough theorems from the second paper of Buthe that this result should now be conditionally formalizable within the project.
