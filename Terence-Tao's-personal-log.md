@@ -406,6 +406,6 @@ Project leaderboard: Unclaimed 35, Claimed 23, In progress 2, In review 3, Compl
 
 Project leaderboard: Unclaimed 35, Claimed 23, In progress 2, In review 1, Completed 181.
 
-Heard back from the authors of the source papers for the Ramanujan paper acknowledging the sign issue, but there should be a repair that does not dramatically alter the structure of the argument.  However, some of the theorems in the current blueprint are already claimed by various contributors, so they will need to be notified if the theorem statements change.
+Heard back from the authors of the source papers for the Ramanujan paper acknowledging the sign issue, but there should be a repair that does not dramatically alter the structure of the argument.  However, some of the theorems in the current blueprint are already claimed by various contributors, so they will need to be notified if the theorem statements change.  Hyunsik Chae [has already gotten to work](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1112) implementing such a fix.
 
 One of the theorems in that project, `pi_bound_2`, had an incorrect reference in the source material (it pointed to one paper by Buthe instead of another), and as such was not previously assigned as a task, but I have now chased down the references and added enough theorems from the second paper of Buthe that this result should now be conditionally formalizable within the project.
