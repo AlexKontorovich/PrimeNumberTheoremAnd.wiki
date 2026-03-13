@@ -415,3 +415,5 @@ One of the theorems in that project, `pi_bound_2`, had an incorrect reference in
 Project leaderboard: Unclaimed 38, Claimed 21, In progress 2, In review 1, Completed 182.
 
 Progress is being made on correcting the Ramanujan file, though it has meant that some previously claimed tasks had to become unclaimed.  
+
+Pietro Monticone and the new version of Aristotle has been able to close a number of extant sorries, including some involving primality checking of very large numbers which was done by `native_decide`.  Similarly to how we already implemented a log table file, we will now also implement a prime table file to store these large prime numbers for future use, in the hope that the verification of their primality only has to be done very infrequently.
