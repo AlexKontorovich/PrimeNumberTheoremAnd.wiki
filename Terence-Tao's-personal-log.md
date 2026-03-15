@@ -425,3 +425,7 @@ Project leaderboard: Unclaimed 34, Claimed 20, In progress 2, In review 3, Compl
 I have created a new file [`TMEEMT.lean`](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/PrimeNumberTheoremAnd/TMEEMT.lean) to formalize the statements of the results in the [TME-EMT wiki](https://tme-emt-wiki-gitlab-io-9d3436.gitlab.io/).  With the aid of an AI agent, this was quite smooth, with three sections of the first chapter of the wiki formalized in a couple hours; in fact the main difficulty was in transferring over the bibliographic references, which I did not automate (there were enough edge cases with references that were difficult to source that I preferred to do that by hand).
 
 Pietro and Aristotle managed to prove a Lean theorem that [required verifying that two 18-digit numbers were prime](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/PrimeNumberTheoremAnd/PrimeTables.lean), purely by `native_decide`!  It turns out that the `Decidable` instance of `Nat.Prime` implements trial division up to the square root, which can be reasonably implemented at this size, though it takes about six minutes or so.  As with the log tables before them, these numbers are being placed into a `PrimeTables` file for now.  Perhaps in the future we will find faster ways to verify these sorts of large prime numbers.
+
+# Day 60 (Mar 15, 2026)
+
+Project leaderboard: Unclaimed 33, Claimed 21, In progress 2, In review 1, Completed 187.
