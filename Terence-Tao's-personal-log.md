@@ -475,3 +475,8 @@ Project leaderboard: Unclaimed 30, Claimed 22, In progress 2, In review 1, Compl
 Project leaderboard: Unclaimed 30, Claimed 22, In progress 0, In review 1, Completed 191.
 
 Not much to report on the IEANTN side - UCLA is on a spring break - but the [Iwaniec-Kowalski project is moving forward](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/IwaniecKowalski/near/581701342), with several backlog pull requests cleared and new blueprinting planned.
+
+# Day 72 (Mar 27, 2026)
+
+Project leaderboard: Unclaimed 28, Claimed 23, In progress 0, In review 2, Completed 191.
+
