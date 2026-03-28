@@ -480,3 +480,8 @@ Not much to report on the IEANTN side - UCLA is on a spring break - but the [Iwa
 
 Project leaderboard: Unclaimed 28, Claimed 23, In progress 0, In review 2, Completed 191.
 
+# Day 73 (Mar 28, 2026)
+
+Project leaderboard: Unclaimed 27, Claimed 23, In progress 0, In review 2, Completed 192.
+
+Xianji Li has <A HREF="https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1218">found and implemented</A> a nice way to approximate $\mathrm{li}(2)$ (or more generally any other logarithmic integral) to high accuracy, by first developing a highly convergent series for the logarithmic integral involving the Euler-Mascheroni constant, and also finding a highly convergent series for the latter.  
