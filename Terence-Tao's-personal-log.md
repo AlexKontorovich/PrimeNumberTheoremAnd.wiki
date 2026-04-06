@@ -519,3 +519,9 @@ Project leaderboard: Unclaimed 36, Claimed 26, In progress 0, In review 1, Compl
 # Day 81 (Apr 5, 2026)
 
 Project leaderboard: Unclaimed 36, Claimed 26, In progress 0, In review 1, Completed 199.
+
+# Day 82 (Apr 6, 2026)
+
+Project leaderboard: Unclaimed 52, Claimed 23, In progress 0, In review 1, Completed 199.
+
+Starting to become more active on the project again; making a push now to formalize BKLNW (adding a dozen more tasks), and also to finish off the Ramanujan subproject (which meant that some stale claims needed to be unclaimed).  So the dashboard will be somewhat fluid for a while.
