@@ -526,8 +526,12 @@ Project leaderboard: Unclaimed 52, Claimed 23, In progress 0, In review 1, Compl
 
 Starting to become more active on the project again; making a push now to formalize BKLNW (adding a dozen more tasks), and also to finish off the Ramanujan subproject (which meant that some stale claims needed to be unclaimed).  So the dashboard will be somewhat fluid for a while.
 
-# Day 82 (Apr 6, 2026)
+# Day 83 (Apr 7, 2026)
 
 Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
 
 Hyunsik Chae [has finished off the Ramanujan.lean formalization](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1265), with over 2000 lines of AI-generated code.  To aid in compilation times, some of the pure computations have been offloaded to a separate file `RamanujanComputations.lean`.  Some further golfing by myself (with a small amount of assistance from Claude Code) was able to shave about 200 lines off of the code (which contained a certain number of redundancies, for instance proving small linear combinations of existing bounds via `linarith` before finishing with a further call to `linarith` or `nlinarith`, and which did not use the powerful new `grind` tactic).
+
+# Day 84 (Apr 8, 2026)
+
+Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
