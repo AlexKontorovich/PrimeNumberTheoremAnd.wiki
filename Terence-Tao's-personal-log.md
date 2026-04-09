@@ -535,3 +535,7 @@ Hyunsik Chae [has finished off the Ramanujan.lean formalization](https://github.
 # Day 84 (Apr 8, 2026)
 
 Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
+
+# Day 85 (Apr 9, 2026)
+
+Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
