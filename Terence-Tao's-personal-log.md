@@ -575,3 +575,7 @@ Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Compl
 Alex Nguyen has been steadily chipping away at formalizing the Chirre-Helfgott paper (using an unpublished variant of one of the key sections), in particular getting to [some delicate contour integration](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1278) that is at the heart of constructing certain key weights with good properties.
 
 Separately, Arend Mellendijk has elected to [blueprint-link the PNT+ project](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1272) to his external project to formalize the Bombieri-Vinogradov theorem.  I think this flexibility to have different levels of coordination with the PNT+ project is a good thing; not everything has to be centralized into the main project.
+
+# Day 94 (Apr 18, 2026)
+
+Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Completed 207.
