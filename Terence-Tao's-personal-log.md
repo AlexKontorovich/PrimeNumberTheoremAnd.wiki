@@ -614,3 +614,6 @@ Project leaderboard: Unclaimed 44, Claimed 25, In progress 0, In review 3, Compl
 
 I have [started a discussion](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Mathlib-suitable.20version.20of.20Mertens.20theorem.3F/with/591034615) on getting a Mathlib-ready version of Mertens' theorems.  This will be a slightly different type of project than the explicit analytic number theory projects as the aim would be to streamline and maintain the code to Mathlib's standards; in particular, arbitrary AI-generated proofs would not be acceptable here.
 
+# Day 103 (Apr 27, 2026)
+
+Project leaderboard: Unclaimed 44, Claimed 25, In progress 0, In review 3, Completed 212.
