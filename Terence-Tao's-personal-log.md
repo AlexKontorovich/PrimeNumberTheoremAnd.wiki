@@ -633,3 +633,7 @@ Project leaderboard: Unclaimed 55, Claimed 26, In progress 0, In review 1, Compl
 # Day 106 (May 1, 2026)
 
 Project leaderboard: Unclaimed 50, Claimed 28, In progress 0, In review 2, Completed 227.
+
+The Fourier-analytic component of the Chirre-Helfgott paper continues to be formalized, thanks almost entirely to the heroic efforts of Alex Nguyen.  I am working from an unpublished version of this paper kindly provided to me by Helfgott; hopefully it will become public soon, which may accelerate the process of formalizing the entire paper.
+
+I [have written a short self-contained proof of the Chebyshev lower bound](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/PrimeNumberTheoremAnd/Mathlib/NumberTheory/Chebyshev.lean) $\psi(n) \geq n \log 2 - \log(n+1)$, with an aim to upstreaming to Mathlib; I have [asked the rest of the PNT+ community](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/A.20short.20proof.20of.20the.20Chebyshev.20lower.20bound/with/592327428) for advice on how to proceed on this.
