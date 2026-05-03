@@ -643,3 +643,7 @@ I [have written a short self-contained proof of the Chebyshev lower bound](https
 Project leaderboard: Unclaimed 43, Claimed 31, In progress 0, In review 2, Completed 231.
 
 Alistair Irving has begun to chip away at the Mertens project.  Meanwhile, [Ruben Van de Velde gave](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/A.20short.20proof.20of.20the.20Chebyshev.20lower.20bound/near/592350036) a nice review of my initial Chebyshev Mathlib proposal, which has led to several stylistic improvements and a better understanding on my part on the Mathlib "house style".
+
+# Day 108 (May 3, 2026)
+
+Project leaderboard: Unclaimed 43, Claimed 30, In progress 0, In review 3, Completed 231.
