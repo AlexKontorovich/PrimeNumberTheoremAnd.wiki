@@ -674,3 +674,4 @@ Project leaderboard: Unclaimed 37, Claimed 26, In progress 1, In review 1, Compl
 
 Project leaderboard: Unclaimed 36, Claimed 26, In progress 1, In review 2, Completed 243.
 
+The Chebyshev PR has undergone multiple revisions from the Mathilb review process but is still on the queue.  Meanwhile, the Mertens subproject is advancing steadily, with the first theorem essentially complete and most of the second theorem also formalized now, largely thanks to the efforts of Alistair Irving.
