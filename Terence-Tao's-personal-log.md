@@ -665,3 +665,12 @@ I have [submitted the Chebyshev lower bound material to Mathlib](https://github.
 # Day 111 (May 7, 2026)
 
 Project leaderboard: Unclaimed 37, Claimed 26, In progress 1, In review 1, Completed 243.
+
+# Day 112 (May 8, 2026)
+
+Project leaderboard: Unclaimed 37, Claimed 26, In progress 1, In review 1, Completed 243.
+
+# Day 113 (May 9, 2026)
+
+Project leaderboard: Unclaimed 36, Claimed 26, In progress 1, In review 2, Completed 243.
+
