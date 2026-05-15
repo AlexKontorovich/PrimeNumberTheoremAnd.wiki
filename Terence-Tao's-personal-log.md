@@ -690,8 +690,17 @@ The Chebyshev PR is now merged into Mathlib!  The Costa-Pereira inequality and E
 
 Project leaderboard: Unclaimed 31, Claimed 27, In progress 1, In review 1, Completed 250.
 
-# Day 116 (May 12, 2026)
+# Day 116 (May 13, 2026)
 
 Project leaderboard: Unclaimed 28, Claimed 26, In progress 1, In review 2, Completed 253.
 
 There is [work in progress](https://github.com/leanprover-community/mathlib-at-ICERM26/tree/stieltjes) to develop Riemann-Stieltjes integration in Mathlib (as part of the ongoing ICERM workshop of formalization in analysis).  This will unblock several outstanding tasks in the repository once it is upstreamed.
+
+# Day 117 (May 14, 2026)
+
+Project leaderboard: Unclaimed 28, Claimed 26, In progress 1, In review 2, Completed 253.
+
+# Day 118 (May 15, 2026)
+
+Project leaderboard: Unclaimed 25, Claimed 27, In progress 1, In review 2, Completed 255.
+
