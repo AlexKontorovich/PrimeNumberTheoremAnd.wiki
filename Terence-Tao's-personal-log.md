@@ -724,6 +724,8 @@ Project leaderboard: Unclaimed 22, Claimed 25, In progress 1, In review 2, Compl
 
 Project leaderboard: Unclaimed 22, Claimed 13, In progress 1, In review 2, Completed 272.
 
+Some cleanup of claimed tasks, some of which had actually been completed without being processed, and others were disclaimed by contributors who were no longer able to fulfil them.
+
 # Day 123 (May 21, 2026)
 
 Project leaderboard: Unclaimed 21, Claimed 12, In progress 1, In review 3, Completed 273.
@@ -731,3 +733,7 @@ Project leaderboard: Unclaimed 21, Claimed 12, In progress 1, In review 3, Compl
 # Day 124 (May 22, 2026)
 
 Project leaderboard: Unclaimed 21, Claimed 12, In progress 1, In review 2, Completed 274.
+
+# Day 125 (May 23, 2026)
+
+Project leaderboard: Unclaimed 19, Claimed 13, In progress 1, In review 2, Completed 275.
