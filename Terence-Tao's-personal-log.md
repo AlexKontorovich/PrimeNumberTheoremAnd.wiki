@@ -767,3 +767,9 @@ Project leaderboard: Unclaimed 16, Claimed 15, In progress 1, In review 2, Compl
 Project leaderboard: Unclaimed 28, Claimed 14, In progress 1, In review 2, Completed 278.
 
 Issues for Section 5 of the Chirre-Helfgott paper are now available (thanks in large part to an AI agent to get all the statements formalized adequately).  In addition to simplifying the contours to be rectangles, an additional hypothesis is added that all poles are simple; this should bring formalization within reach of the existing residue theorem support in Mathlib.
+
+# Day 132 (May 30, 2026)
+
+Project leaderboard: Unclaimed 28, Claimed 13, In progress 1, In review 3, Completed 278.
+
+I am continuing to experiment with using AI agents to accelerate the maintainance of the IEANTN project. Today I created an initial stub for formalizing Kadiri's paper "[Une region explicite sans zero pour la fonction Zeta de Riemann](https://arxiv.org/abs/math/0401238)", which is the basis for all modern versions of the classical zero-free region.  There is a key identity, derived from the Hadamard factorization of the Riemann xi function, which we are [close to having in PNT+](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/Hadamard.20factorization.20-.20PR.20ideas/with/598724130); once that lands we have a clear path to formalizing Kadiri's paper. 
