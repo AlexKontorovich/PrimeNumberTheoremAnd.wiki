@@ -704,6 +704,8 @@ Project leaderboard: Unclaimed 28, Claimed 26, In progress 1, In review 2, Compl
 
 Project leaderboard: Unclaimed 25, Claimed 27, In progress 1, In review 2, Completed 255.
 
+I [gave a talk at ICERM](https://icerm.brown.edu/video_archive/4649) on the IEANTN; [here are the slides](https://app.icerm.brown.edu/assets/583/10902/10902_6145_Tao_051520261130_Slides.pdf).
+
 # Day 119 (May 16, 2026)
 
 Project leaderboard: Unclaimed 25, Claimed 26, In progress 1, In review 2, Completed 256.
@@ -800,3 +802,8 @@ Project leaderboard: Unclaimed 25, Claimed 15, In progress 2, In review 1, Compl
 
 Project leaderboard: Unclaimed 29, Claimed 15, In progress 2, In review 2, Completed 282.
 
+# Day 138 (Jun 6, 2026)
+
+Project leaderboard: Unclaimed 35, Claimed 12, In progress 2, In review 3, Completed 284.
+
+I [launched the subproject](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/New.20subproject.3A.20Kadiri.27s.20explicit.20zero.20free.20region) to formalize aspects of Kadiri's paper on zero-free regions of the zeta function.
