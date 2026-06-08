@@ -813,3 +813,7 @@ I [launched the subproject](https://leanprover.zulipchat.com/#narrow/channel/423
 Project leaderboard: Unclaimed 35, Claimed 12, In progress 2, In review 2, Completed 286.
 
 A burst of activity today.  Chris Birkbeck [has announced](https://leanprover.zulipchat.com/#narrow/channel/423402-PrimeNumberTheorem.2B/topic/What.20route.20to.20take.20to.20Chebotarev.3F/near/600992420) a formalization of the Dirichlet density version of the Chebotarev density theorem, which now provides a clear roadmap to get the weak PNT version of that theorem as well.  Matteo Cippolina is [starting the process](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1496) of upstreaming the proof of the Hadamard factorization theorem, which among other things will enable the Kadiri formalization project to go forward. And [Alistair Irving is finishing off](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1498) the third Mertens theorem, so that we can start working on upstreaming those results to Mathlib.
+
+# Day 141 (Jun 8, 2026)
+
+Project leaderboard: Unclaimed 32, Claimed 12, In progress 2, In review 2, Completed 289.
