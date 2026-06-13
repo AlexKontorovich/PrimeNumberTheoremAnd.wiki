@@ -840,4 +840,4 @@ Project leaderboard: Unclaimed 19, Claimed 14, In progress 2, In review 1, Compl
 
 Project leaderboard: Unclaimed 27, Claimed 13, In progress 2, In review 5, Completed 302.
 
-New Kadiri tasks have been added.  The verification of BKLNW table 10 has turned out to be computationally expensive (over 15 minutes to build), so we are now working on ways to golf the (AI-generated) code.
+New Kadiri tasks have been added.  The verification of BKLNW table 10 has turned out to be computationally expensive (over 15 minutes to build), so we are now working on ways to golf the (AI-generated) code.  By taking more advantage of log tables to consolidate various logarithmic and exponential inequlaities, we were able to save 10 minutes from the build time.
