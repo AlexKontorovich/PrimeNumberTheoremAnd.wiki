@@ -853,3 +853,9 @@ Project leaderboard: Unclaimed 27, Claimed 12, In progress 3, In review 5, Compl
 # Day 148 (Jun 16, 2026)
 
 Project leaderboard: Unclaimed 26, Claimed 11, In progress 3, In review 3, Completed 306.
+
+# Day 149 (Jun 17, 2026)
+
+Project leaderboard: Unclaimed 30, Claimed 9, In progress 4, In review 4, Completed 307.
+
+Making a final push on the Mertens project, with the last two tasks broken up into seven smaller tasks.  Separately, the [first Mertens theorem is now being pushed to Mathlib](https://github.com/leanprover-community/mathlib4/pull/40656), with the second and third to follow.  The Costa-Pereira inequalities have [already been merged](https://github.com/leanprover-community/mathlib4/pull/40569).
