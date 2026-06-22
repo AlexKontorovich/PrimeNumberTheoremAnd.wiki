@@ -878,3 +878,6 @@ Project leaderboard: Unclaimed 7, Claimed 15, In progress 5, In review 7, Comple
 
 Advances in autoformalization have created a real shift in the leaderboard: almost all the formalization tasks are now claimed, with the bottleneck moving into review of lengthy AI-generated proofs.  Going forward, I will have to take more care in scoping the formalization tasks to avoid bloat (many AI-generated proofs end up generating significant mini-libraries of results not currently well supported in Mathlib; for instance, one issue requiring the inverse Laplace transform generated thousands of lines of bespoke code to prove the Laplace inversion formula.  Longer-term, the correct solution is to carefully design a general API for Laplace transform inversion that would go into Mathlib, and then refactor this lengthy proof to rely on that; but that is a task for a later time.
 
+# Day 154 (Jun 22, 2026)
+
+Project leaderboard: Unclaimed 7, Claimed 15, In progress 5, In review 7, Completed 320.
