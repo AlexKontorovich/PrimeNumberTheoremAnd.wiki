@@ -897,3 +897,9 @@ Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Comple
 # Day 157 (Jun 26, 2026)
 
 Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Completed 320.
+
+# Day 158 (Jun 27, 2026)
+
+Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Completed 320.
+
+I have been focusing my efforts recently on the upstreaming of Mertens' theorem to Mathlib.  Currently the first theorem and most of the second theorem has now been refactored (after significant effort on my part) to a cluster of PRs to Mathlib, and a separate PR on the Dirichlet series formula for the log of the zeta function (one of the ingredients for showing that the constant in the von Mangodlt form of the second Mertens theorem is the Euler-Mascheroni constant) is PR'ed (after heavily golfing the original AI-generated proof, and extending it to also handle Dirichlet L-functions).  It is an interestingly different experience than just trying to get any working proof at all; aligning with existing Mathlib infrastructure and conventions, and thinking deeply about the most natural and reusable sublemmas that can be extracted from the argument, has been quite an interesting experience.  For instance, the Mertens upstreaming revealed that it would be convenient to introduce the abstract notion of a "Mertens weight", which is basically a weight function whose partial sums are equal to the logarithm up to bounded error, and establish both a first and second Mertens theorem for such weights, and only then specialize to von Mangoldt or prime weights. This will also generalize nicely in the future to when one wants to consider variants of Mertens theorem for number fields or arithmetic progressions.
