@@ -909,3 +909,7 @@ I have been focusing my efforts recently on the upstreaming of Mertens' theorem 
 Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Completed 320.
 
 Continuing to focus on the Mertens PR, which consists of human golfing combined with AI-assisted review.  There are now [three](https://github.com/leanprover-community/mathlib4/pull/40656) [Mertens-related](https://github.com/leanprover-community/mathlib4/pull/41097) [PRs](https://github.com/leanprover-community/mathlib4/pull/41120) to Mathlib (plus several auxiliary dependency PRs) giving all of Mertens' first and most of Mertens' second; additional PRs (supplying asymptotics for log zeta near s=1, and asymptotics for Dirichlet series for Mertens weights) would be needed to close off Mertens second.
+
+# Day 160 (Jun 29, 2026)
+
+Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Completed 320.
