@@ -933,3 +933,9 @@ Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Comple
 # Day 165 (Jul 4, 2026)
 
 Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
+
+# Day 166 (Jul 5, 2026)
+
+Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
+
+The (hopefully) final PR for upstreaming the Mertens theorems proofs to Mathlib is now [submitted](https://github.com/leanprover-community/mathlib4/pull/41394)!  The process of refactoring the proofs (some of which were AI-generated) into a suitable Mathlib format was more recursively longer than expected (with about a third of the code going into other PRs touching other parts of Mathlib), and the 1400 or so lines of code for the main Mertens file will take a while to be reviewed, but I think I understand the process now.
