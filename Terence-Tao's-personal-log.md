@@ -382,11 +382,7 @@ Project leaderboard: Unclaimed 36, Claimed 26, In progress 2, In review 2, Compl
 
 Another, potentially more serious issue found in the Ramanujan project: the arguments implicitly assume that a certain quantity $m_a$ is non-negative, but we need to apply it in a case where it is negative.  This is likely fixable, but with some non-trivial changes to the argument, and I have contacted the authors about this.
 
-# Day 52 (Mar 7, 2026)
-
-Project leaderboard: Unclaimed 35, Claimed 26, In progress 2, In review 1, Completed 178.
-
-# Day 53 (Mar 8, 2026)
+# Day 52-53 (Mar 7-8, 2026)
 
 Project leaderboard: Unclaimed 35, Claimed 26, In progress 2, In review 1, Completed 178.
 
@@ -394,11 +390,7 @@ Project leaderboard: Unclaimed 35, Claimed 26, In progress 2, In review 1, Compl
 
 Project leaderboard: Unclaimed 35, Claimed 25, In progress 2, In review 1, Completed 179.
 
-# Day 55 (Mar 10, 2026)
-
-Project leaderboard: Unclaimed 35, Claimed 23, In progress 2, In review 3, Completed 179.
-
-# Day 56 (Mar 11, 2026)
+# Day 55-56 (Mar 10-11, 2026)
 
 Project leaderboard: Unclaimed 35, Claimed 23, In progress 2, In review 3, Completed 179.
 
@@ -426,47 +418,15 @@ I have created a new file [`TMEEMT.lean`](https://github.com/AlexKontorovich/Pri
 
 Pietro and Aristotle managed to prove a Lean theorem that [required verifying that two 18-digit numbers were prime](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/PrimeNumberTheoremAnd/PrimeTables.lean), purely by `native_decide`!  It turns out that the `Decidable` instance of `Nat.Prime` implements trial division up to the square root, which can be reasonably implemented at this size, though it takes about six minutes or so.  As with the log tables before them, these numbers are being placed into a `PrimeTables` file for now.  Perhaps in the future we will find faster ways to verify these sorts of large prime numbers.
 
-# Day 60 (Mar 15, 2026)
+# Day 60-64 (Mar 15-19, 2026)
 
 Project leaderboard: Unclaimed 33, Claimed 21, In progress 2, In review 1, Completed 187.
 
-# Day 61 (Mar 16, 2026)
-
-Project leaderboard: Unclaimed 33, Claimed 21, In progress 2, In review 1, Completed 187.
-
-# Day 62 (Mar 17, 2026)
-
-Project leaderboard: Unclaimed 33, Claimed 21, In progress 2, In review 1, Completed 187.
-
-# Day 63 (Mar 18, 2026)
-
-Project leaderboard: Unclaimed 33, Claimed 21, In progress 2, In review 1, Completed 187.
-
-# Day 64 (Mar 19, 2026)
-
-Project leaderboard: Unclaimed 33, Claimed 21, In progress 2, In review 1, Completed 187.
-
-# Day 65 (Mar 20, 2026)
+# Day 65-66 (Mar 20-21, 2026)
 
 Project leaderboard: Unclaimed 31, Claimed 21, In progress 2, In review 1, Completed 189.
 
-# Day 66 (Mar 21, 2026)
-
-Project leaderboard: Unclaimed 31, Claimed 21, In progress 2, In review 1, Completed 189.
-
-# Day 67 (Mar 22, 2026)
-
-Project leaderboard: Unclaimed 30, Claimed 22, In progress 2, In review 1, Completed 189.
-
-# Day 68 (Mar 23, 2026)
-
-Project leaderboard: Unclaimed 30, Claimed 22, In progress 2, In review 1, Completed 189.
-
-# Day 69 (Mar 24, 2026)
-
-Project leaderboard: Unclaimed 30, Claimed 22, In progress 2, In review 1, Completed 189.
-
-# Day 70 (Mar 25, 2026)
+# Day 67-70 (Mar 22-25, 2026)
 
 Project leaderboard: Unclaimed 30, Claimed 22, In progress 2, In review 1, Completed 189.
 
@@ -504,19 +464,11 @@ Project leaderboard: Unclaimed 37, Claimed 22, In progress 1, In review 1, Compl
 
 Project leaderboard: Unclaimed 39, Claimed 25, In progress 0, In review 2, Completed 196.
 
-# Day 78 (Apr 2, 2026)
+# Day 78-79 (Apr 2-3, 2026)
 
 Project leaderboard: Unclaimed 38, Claimed 25, In progress 0, In review 1, Completed 198.
 
-# Day 79 (Apr 3, 2026)
-
-Project leaderboard: Unclaimed 36, Claimed 26, In progress 0, In review 1, Completed 198.
-
-# Day 80 (Apr 4, 2026)
-
-Project leaderboard: Unclaimed 36, Claimed 26, In progress 0, In review 1, Completed 199.
-
-# Day 81 (Apr 5, 2026)
+# Day 80-81 (Apr 4-5, 2026)
 
 Project leaderboard: Unclaimed 36, Claimed 26, In progress 0, In review 1, Completed 199.
 
@@ -532,41 +484,9 @@ Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Compl
 
 Hyunsik Chae [has finished off the Ramanujan.lean formalization](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1265), with over 2000 lines of AI-generated code.  To aid in compilation times, some of the pure computations have been offloaded to a separate file `RamanujanComputations.lean`.  Some further golfing by myself (with a small amount of assistance from Claude Code) was able to shave about 200 lines off of the code (which contained a certain number of redundancies, for instance proving small linear combinations of existing bounds via `linarith` before finishing with a further call to `linarith` or `nlinarith`, and which did not use the powerful new `grind` tactic).
 
-# Day 84 (Apr 8, 2026)
+# Day 84-92 (Apr 16, 2026)
 
 Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
-
-# Day 85 (Apr 9, 2026)
-
-Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
-
-# Day 86 (Apr 10, 2026)
-
-Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
-
-# Day 87 (Apr 11, 2026)
-
-Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
-
-# Day 88 (Apr 12, 2026)
-
-Project leaderboard: Unclaimed 47, Claimed 23, In progress 0, In review 1, Completed 204.
-
-# Day 89 (Apr 13, 2026)
-
-Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Completed 204.
-
-# Day 90 (Apr 14, 2026)
-
-Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Completed 204.
-
-# Day 91 (Apr 15, 2026)
-
-Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Completed 204.
-
-# Day 92 (Apr 16, 2026)
-
-Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Completed 204.
 
 # Day 93 (Apr 17, 2026)
 
@@ -576,11 +496,7 @@ Alex Nguyen has been steadily chipping away at formalizing the Chirre-Helfgott p
 
 Separately, Arend Mellendijk has elected to [blueprint-link the PNT+ project](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pull/1272) to his external project to formalize the Bombieri-Vinogradov theorem.  I think this flexibility to have different levels of coordination with the PNT+ project is a good thing; not everything has to be centralized into the main project.
 
-# Day 94 (Apr 18, 2026)
-
-Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Completed 207.
-
-# Day 95 (Apr 19, 2026)
+# Day 94-95 (Apr 18-19, 2026)
 
 Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Completed 207.
 
@@ -588,11 +504,7 @@ Project leaderboard: Unclaimed 46, Claimed 24, In progress 0, In review 1, Compl
 
 Project leaderboard: Unclaimed 45, Claimed 25, In progress 0, In review 1, Completed 207.
 
-# Day 97 (Apr 21, 2026)
-
-Project leaderboard: Unclaimed 45, Claimed 24, In progress 0, In review 2, Completed 207.
-
-# Day 98 (Apr 22, 2026)
+# Day 97-98 (Apr 22, 2026)
 
 Project leaderboard: Unclaimed 45, Claimed 24, In progress 0, In review 2, Completed 207.
 
@@ -662,11 +574,7 @@ Project leaderboard: Unclaimed 38, Claimed 26, In progress 0, In review 2, Compl
 
 I have [submitted the Chebyshev lower bound material to Mathlib](https://github.com/leanprover-community/mathlib4/pull/38986/), where it has undergone several reviews already; I am working on trying to implement the recommendations.
 
-# Day 111 (May 7, 2026)
-
-Project leaderboard: Unclaimed 37, Claimed 26, In progress 1, In review 1, Completed 243.
-
-# Day 112 (May 8, 2026)
+# Day 111-112 (May 7-8, 2026)
 
 Project leaderboard: Unclaimed 37, Claimed 26, In progress 1, In review 1, Completed 243.
 
@@ -710,11 +618,7 @@ I [gave a talk at ICERM](https://icerm.brown.edu/video_archive/4649) on the IEAN
 
 Project leaderboard: Unclaimed 25, Claimed 26, In progress 1, In review 2, Completed 256.
 
-# Day 120 (May 17, 2026)
-
-Project leaderboard: Unclaimed 22, Claimed 25, In progress 1, In review 2, Completed 260.
-
-# Day 120 (May 18, 2026)
+# Day 120-121 (May 17-18, 2026)
 
 Project leaderboard: Unclaimed 22, Claimed 25, In progress 1, In review 2, Completed 260.
 
@@ -744,11 +648,7 @@ Project leaderboard: Unclaimed 19, Claimed 13, In progress 1, In review 2, Compl
 
 Project leaderboard: Unclaimed 19, Claimed 12, In progress 1, In review 3, Completed 275.
 
-# Day 127 (May 25, 2026)
-
-Project leaderboard: Unclaimed 18, Claimed 13, In progress 1, In review 3, Completed 276.
-
-# Day 128 (May 26, 2026)
+# Day 127-128 (May 25-26, 2026)
 
 Project leaderboard: Unclaimed 18, Claimed 13, In progress 1, In review 3, Completed 276.
 
@@ -782,15 +682,7 @@ With the AI agent assistance, I am now confident enough to implement a long-dela
 
 Project leaderboard: Unclaimed 28, Claimed 13, In progress 1, In review 2, Completed 279.
 
-# Day 134 (Jun 1, 2026)
-
-Project leaderboard: Unclaimed 25, Claimed 15, In progress 2, In review 2, Completed 281.
-
-# Day 135 (Jun 2, 2026)
-
-Project leaderboard: Unclaimed 25, Claimed 15, In progress 2, In review 2, Completed 281.
-
-# Day 136 (Jun 3, 2026)
+# Day 134-136 (Jun 1-3, 2026)
 
 Project leaderboard: Unclaimed 25, Claimed 15, In progress 2, In review 2, Completed 281.
 
@@ -864,11 +756,7 @@ Making a final push on the Mertens project, with the last two tasks broken up in
 
 Project leaderboard: Unclaimed 22, Claimed 9, In progress 3, In review 10, Completed 310.
 
-# Day 151 (Jun 19, 2026)
-
-Project leaderboard: Unclaimed 8, Claimed 15, In progress 5, In review 9, Completed 317.
-
-# Day 152 (Jun 20, 2026)
+# Day 151-152 (Jun 19-20, 2026)
 
 Project leaderboard: Unclaimed 8, Claimed 15, In progress 5, In review 9, Completed 317.
 
@@ -878,23 +766,11 @@ Project leaderboard: Unclaimed 7, Claimed 15, In progress 5, In review 7, Comple
 
 Advances in autoformalization have created a real shift in the leaderboard: almost all the formalization tasks are now claimed, with the bottleneck moving into review of lengthy AI-generated proofs.  Going forward, I will have to take more care in scoping the formalization tasks to avoid bloat (many AI-generated proofs end up generating significant mini-libraries of results not currently well supported in Mathlib; for instance, one issue requiring the inverse Laplace transform generated thousands of lines of bespoke code to prove the Laplace inversion formula.  Longer-term, the correct solution is to carefully design a general API for Laplace transform inversion that would go into Mathlib, and then refactor this lengthy proof to rely on that; but that is a task for a later time.
 
-# Day 154 (Jun 22, 2026)
+# Day 154-156 (Jun 22-24, 2026)
 
 Project leaderboard: Unclaimed 7, Claimed 15, In progress 5, In review 7, Completed 320.
 
-# Day 155 (Jun 23, 2026)
-
-Project leaderboard: Unclaimed 7, Claimed 15, In progress 5, In review 7, Completed 320.
-
-# Day 156 (Jun 24, 2026)
-
-Project leaderboard: Unclaimed 7, Claimed 15, In progress 5, In review 7, Completed 320.
-
-# Day 156 (Jun 25, 2026)
-
-Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Completed 320.
-
-# Day 157 (Jun 26, 2026)
+# Day 156-157 (Jun 26, 2026)
 
 Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Completed 320.
 
@@ -914,23 +790,7 @@ Continuing to focus on the Mertens PR, which consists of human golfing combined 
 
 Project leaderboard: Unclaimed 6, Claimed 16, In progress 5, In review 7, Completed 320.
 
-# Day 161 (Jun 30, 2026)
-
-Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
-
-# Day 162 (Jul 1, 2026)
-
-Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
-
-# Day 163 (Jul 2, 2026)
-
-Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
-
-# Day 164 (Jul 3, 2026)
-
-Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
-
-# Day 165 (Jul 4, 2026)
+# Day 161-165 (Jun 30-Jul 4, 2026)
 
 Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
 
@@ -939,3 +799,7 @@ Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Comple
 Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
 
 The (hopefully) final PR for upstreaming the Mertens theorems proofs to Mathlib is now [submitted](https://github.com/leanprover-community/mathlib4/pull/41394)!  The process of refactoring the proofs (some of which were AI-generated) into a suitable Mathlib format was more recursively longer than expected (with about a third of the code going into other PRs touching other parts of Mathlib), and the 1400 or so lines of code for the main Mertens file will take a while to be reviewed, but I think I understand the process now.
+
+# Day 167-170 (Jul 6-9, 2026)
+
+Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
