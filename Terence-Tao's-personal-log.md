@@ -804,6 +804,10 @@ The (hopefully) final PR for upstreaming the Mertens theorems proofs to Mathlib 
 
 Project leaderboard: Unclaimed 5, Claimed 17, In progress 5, In review 7, Completed 320.
 
-# Day 171-172 (Jul 10-11, 2026)
+# Day 171-174 (Jul 10-13, 2026)
 
 Project leaderboard: Unclaimed 4, Claimed 17, In progress 5, In review 8, Completed 320.
+
+# Day 175 (Jul 14, 2026)
+
+Project leaderboard: Unclaimed 2, Claimed 17, In progress 4, In review 8, Completed 323.
