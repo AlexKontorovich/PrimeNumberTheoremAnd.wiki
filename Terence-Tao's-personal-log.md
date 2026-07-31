@@ -819,3 +819,7 @@ Project leaderboard: Unclaimed 2, Claimed 17, In progress 4, In review 7, Comple
 I have not been adding any new issues to the project for a while, because in recent weeks most of the PRs to these issues have been AI-generated and of widely variable quality, in particular often adding significant bloat to the codebase even as they technically solve the issue requested.  As a first step to reorienting the project in the era of highly automated pull requests, I have created (with AI assistance, naturally) a [style guide for pull requests](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/PULL_REQUEST_STYLE.md) that is intended to be read by such automated agents as well as by humans.  This will be updated as the project evolves.
 
 Meanwhile, I am experimenting with AI agents to do some other cleanup of the repository, for instance adding in some "TODO" references, and importing more results from the TME-EMT wiki.  My activity may be a bit limited in the next two weeks due to travel, however.
+
+# Day 202 (Jul 31, 2026)
+
+Project leaderboard: Unclaimed 1, Claimed 18, In progress 1, In review 3, Completed 331.
